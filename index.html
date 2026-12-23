@@ -18,6 +18,7 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-heigh
 h2{font-size:clamp(30px,4.4vw,46px);max-width:20ch}h3{font-size:23px}p{margin:0;max-width:62ch}
 a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;border-radius:6px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -27,6 +28,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;padding:14px max(5vw,16px,calc((100vw - 1240px)/2))}
 header b{font:500 19px "Space Grotesk",sans-serif}
 nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:flex;align-items:center;min-height:44px;font-size:15px;text-decoration:none}nav a:hover{text-decoration:underline}
+@media(max-width:480px){nav{width:100%;gap:0 8px;justify-content:space-between}nav a{font-size:14px}}
 .hero{padding-top:clamp(20px,3vw,36px);padding-bottom:0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,5vw,72px);align-items:end}
 .hero h1{font-size:clamp(35px,5vw,52px)}
 .intro{display:grid;gap:22px;justify-items:start;align-self:center;padding-bottom:36px}
@@ -42,7 +44,7 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:flex;align-items:center
     <h1>I connect your CRM, calls, messages and billing into one system</h1>
     <p>I’m Hari, a Zoho solution architect and Salesforce developer based in Dubai. I customize CRMs, build the integrations around them, and add AI agents where they save your team real work.</p>
     <dl class="facts"><div><dt>years with Zoho</dt><dd>9+</dd></div><div><dt>Zoho apps</dt><dd>14+</dd></div></dl>
-    <a class="btn" href="#contact">Discuss your project</a>
+    <div class="acts"><a class="btn" href="#contact">Discuss your project</a><a class="btn line" href="https://www.linkedin.com/in/hari-narayan-dwivedi-5a9232b2" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
   </div>
   <div class="me"><img src="hari.webp" width="820" height="860" alt="Hari Narayan Dwivedi, smiling, in a blue blazer and white shirt"></div>
 </section>
@@ -192,18 +194,18 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:flex;align-items:center
 
 <style>
 .end{background:var(--green);color:#0b0b10;display:grid;gap:22px;justify-items:start}
-.end p{font-size:19px}.end .btn{background:#0b0b10;color:#fff}.reach{list-style:none;margin:8px 0 0;padding:0;width:100%;display:flex;flex-wrap:wrap;gap:18px 56px}.reach span{display:block;font-size:15px}.reach a{display:inline-flex;align-items:center;min-height:44px;font:500 clamp(18px,2.2vw,23px) "Space Grotesk",sans-serif;overflow-wrap:anywhere}.end :focus-visible{outline-color:#0b0b10}
+.end p{font-size:19px}.end .btn:not(.line){background:#0b0b10;color:#fff}.reach{list-style:none;margin:8px 0 0;padding:0;width:100%;display:flex;flex-wrap:wrap;gap:18px 56px}.reach span{display:block;font-size:15px}.reach a{display:inline-flex;align-items:center;min-height:44px;font:500 clamp(18px,2.2vw,23px) "Space Grotesk",sans-serif;overflow-wrap:anywhere}.end :focus-visible{outline-color:#0b0b10}
 footer{padding:24px max(5vw,16px,calc((100vw - 1240px)/2));font-size:15px;color:var(--soft)}
 </style>
 <section class="band end" id="contact">
   <h2>Tell me what slows your team down</h2>
   <p>Send me a short note with the tools you use now and the task you’d like to stop doing by hand.</p>
-  <a class="btn" href="https://wa.me/971525310606" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  <div class="acts"><a class="btn" href="https://wa.me/971525310606" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn line" href="https://www.linkedin.com/in/hari-narayan-dwivedi-5a9232b2" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
   <ul class="reach">
     <li><span>Email</span><a href="mailto:dwivediharinarayan@gmail.com">dwivediharinarayan@gmail.com</a></li>
     <li><span>Phone (UAE)</span><a href="tel:+971525310606">+971 52 531 0606</a></li>
     <li><span>Phone (India)</span><a href="tel:+919643055608">+91 96430 55608</a></li>
-    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/hari-narayan-dwivedi-5a9232b2/" target="_blank" rel="noopener">Hari Narayan Dwivedi</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/hari-narayan-dwivedi-5a9232b2" target="_blank" rel="noopener">linkedin.com/in/hari-narayan-dwivedi-5a9232b2</a></li>
   </ul>
 </section>
 </main>
