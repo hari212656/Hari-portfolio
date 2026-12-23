@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hari Narayan Dwivedi</title>
-<meta name="claude:search" content="Personal portfolio website of Hari Narayan Dwivedi, a Zoho solution architect and Salesforce developer. Visitors pick an industry to see how an enquiry moves through a connected system, then read delivered work, eight industry scenarios, services, work history and contact details. Opens with a portrait photo. White and signal green, large type. Also a freelancer site, resume site or CV page.">
+<meta name="claude:search" content="Personal portfolio website of Hari Narayan Dwivedi, a Zoho solution architect and Salesforce developer. Visitors see how an enquiry moves through a connected system and which payment, WhatsApp, marketing and e-invoicing APIs it uses, then read delivered work, eight industry scenarios, services, work history and contact details. Opens with a portrait photo. White and signal green, large type. Also a freelancer site, resume site or CV page.">
 <meta name="description" content="Zoho solution architect and Salesforce developer. CRM customization, integrations, AI voice agents and business automation.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500&display=swap">
 <style>
@@ -51,23 +51,31 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:flex;align-items:center
 .flow{background:var(--green);color:#0b0b10;padding-block:clamp(28px,4vw,52px)}
 .flow :focus-visible{outline-color:#0b0b10}
 .flow h2{font-size:clamp(24px,3vw,32px);max-width:none}
-.pick{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 30px}
-.pick button{font:500 16px Inter,sans-serif;min-height:44px;padding:0 17px;border:2px solid #0b0b10;border-radius:6px;background:none;color:#0b0b10;cursor:pointer}
-.pick button[aria-pressed=true]{background:#0b0b10;color:#fff}
-#steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;min-height:270px}
+#steps{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px}
 #steps li{position:relative;background:#fff;border-radius:8px;padding:18px;box-shadow:0 7px 0 #007a47}
 #steps li+li::before{content:"";position:absolute;left:-26px;top:58px;width:26px;height:5px;background:#0b0b10}
 #steps svg{display:block;width:100%;height:84px;margin-bottom:16px}
 #steps b{display:block;font:500 19px/1.2 "Space Grotesk",sans-serif;margin-bottom:6px}
 #steps span{font-size:15px;line-height:1.45;display:block}
-.note{font-size:14px;margin-top:26px}
-@media(max-width:900px){#steps{grid-template-columns:1fr;gap:18px;min-height:0}#steps li{display:grid;grid-template-columns:92px 1fr;column-gap:16px;align-content:center}#steps svg{grid-row:1/3;height:66px;margin:0}#steps b{align-self:end;margin-bottom:3px}#steps li+li::before{left:60px;top:-18px;width:5px;height:18px}}
+.flow .via{margin-top:clamp(36px,4vw,52px)}
+.apis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:18px 0 0}
+.apis div{border-top:3px solid #0b0b10;padding-top:14px}
+.apis dt{font-weight:600;font-size:16px;margin-bottom:8px}
+.apis dd{margin:0;font:500 21px/1.25 "Space Grotesk",sans-serif;padding:4px 0}
+@media(max-width:900px){.apis{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.apis{grid-template-columns:1fr}}
+@media(max-width:900px){#steps{grid-template-columns:1fr;gap:18px}#steps li{display:grid;grid-template-columns:92px 1fr;column-gap:16px;align-content:center}#steps svg{grid-row:1/3;height:66px;margin:0}#steps b{align-self:end;margin-bottom:3px}#steps li+li::before{left:60px;top:-18px;width:5px;height:18px}}
 </style>
 <section class="band flow" aria-labelledby="fh">
   <h2 id="fh">Follow one enquiry through a connected system</h2>
-  <div class="pick" id="pick" role="group" aria-label="Choose an industry"></div>
-  <ol id="steps" aria-live="polite"></ol>
-  <p class="note">Example designs for industries I work in, not client case studies.</p>
+  <ol id="steps"></ol>
+  <h2 class="via">Connected through APIs</h2>
+  <dl class="apis">
+    <div><dt>Payments</dt><dd>Tabby</dd><dd>Tamara</dd><dd>Network International</dd><dd>Razorpay</dd></div>
+    <div><dt>WhatsApp</dt><dd>Zoho’s built-in WhatsApp</dd><dd>AiSensy</dd></div>
+    <div><dt>Marketing</dt><dd>Mailchimp</dd></div>
+    <div><dt>E-invoicing</dt><dd>UAE e-invoicing through the KGRN vendor API</dd></div>
+  </dl>
 </section>
 
 <style>
@@ -130,7 +138,7 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{display:flex;align-items:center
     <article><h3>AI and voice agents</h3><p>Agents that answer, call, look things up and write the result back to your CRM.</p>
       <ul><li>Inbound and outbound AI calling workflows</li><li>OpenAI, ChatGPT and Claude integrations</li><li>RAG applications and MCP integrations</li><li>ElevenLabs voice agents, n8n and Zapier</li></ul></article>
     <article><h3>Integrations</h3><p>Your systems pass data to each other, so nobody has to type it twice.</p>
-      <ul><li>REST APIs, webhooks and OAuth</li><li>WhatsApp with AiSensy, and Mailchimp for marketing</li><li>Payments: Tabby, Tamara, Razorpay and Network International</li><li>Telephony and other communication tools</li></ul></article>
+      <ul><li>REST APIs, webhooks and OAuth</li><li>WhatsApp and marketing automation</li><li>Payment gateways and UAE e-invoicing</li><li>Telephony and other communication tools</li></ul></article>
   </div>
 </section>
 
@@ -202,24 +210,16 @@ const pics={
  form:`<rect x="3" y="3" width="104" height="78" rx="7" fill="none" stroke="${K}" stroke-width="4"/>`+bar(15,17,48)+bar(15,33,78)+`<rect x="15" y="51" width="42" height="18" rx="4" fill="${G}"/>`,
  chat:`<path d="M10 4h72a7 7 0 0 1 7 7v22a7 7 0 0 1-7 7H24L10 50V40a7 7 0 0 1-7-7V11a7 7 0 0 1 7-7z" fill="${K}"/><path d="M46 46h62a7 7 0 0 1 7 7v16a7 7 0 0 1-7 7v7l-12-7H46a7 7 0 0 1-7-7V53a7 7 0 0 1 7-7z" fill="${G}"/>`+bar(16,18,52,'#fff')+bar(52,57,46,'#fff'),
  crm:`<rect x="3" y="3" width="112" height="78" rx="7" fill="${M}"/><circle cx="25" cy="27" r="12" fill="${K}"/>`+bar(45,16,54,K)+bar(45,30,36,G)+bar(14,51,88,'#fff')+bar(14,65,62,'#fff'),
- path:`<path d="M20 20h46v44h36" fill="none" stroke="${K}" stroke-width="5"/><rect x="3" y="5" width="34" height="30" rx="6" fill="${G}"/><rect x="49" y="27" width="34" height="30" rx="6" fill="${M}" stroke="${K}" stroke-width="4"/><rect x="84" y="50" width="33" height="30" rx="6" fill="${G}"/>`,
  bill:`<path d="M12 2h74v80l-12.3-9-12.4 9L49 73l-12.3 9-12.4-9L12 82z" fill="${M}"/>`+bar(24,15,34,K)+bar(24,31,50,'#fff')+bar(24,44,50,'#fff')+bar(48,58,26,G)
 };
-const data={
- 'Training':[['form','Website form','A learner asks about a course and date.'],['call','AI voice agent','Calls back, answers questions and checks fit.'],['crm','Zoho CRM','Creates the lead with the call summary attached.'],['bill','Zoho Books','Issues the invoice with a payment link.'],['chat','WhatsApp','Sends the joining details and a reminder.']],
- 'Real estate':[['call','Phone call','A buyer rings about a listing after hours.'],['chat','AI agent','Asks budget, area and timing, then offers a viewing.'],['crm','CRM record','Matches the buyer to suitable properties.'],['path','Blueprint','Moves the deal from viewing to offer, step by step.'],['chat','WhatsApp','Confirms the viewing with buyer and agent.']],
- 'Visa services':[['chat','WhatsApp','An applicant asks which documents they need.'],['crm','Zoho CRM','Opens a case for the right visa type.'],['form','Creator portal','Collects the documents and flags missing ones.'],['path','Blueprint','Holds each stage until its checks are complete.'],['bill','Zoho Books','Bills each stage and records the payment.']],
- 'Healthcare':[['call','AI voice agent','Answers the booking line and offers open slots.'],['crm','CRM record','Finds or creates the contact and logs the booking.'],['path','Workflow','Routes the request to the right department.'],['chat','Reminder','Messages before the visit and handles changes.'],['bill','Billing','Prepares the invoice after the appointment.']],
- 'Jewellery':[['form','Order request','A customer asks for a custom piece.'],['crm','Zoho CRM','Stores the customer, design notes and quote.'],['path','Creator app','Tracks the piece through each workshop stage.'],['bill','Inventory and Books','Updates stock and bills the balance.'],['chat','WhatsApp','Tells the customer it’s ready to collect.']]
-};
-const pick=document.getElementById('pick'),steps=document.getElementById('steps');
-const show=n=>{
- steps.innerHTML=data[n].map(([p,t,d])=>`<li>${art(pics[p])}<b>${t}</b><span>${d}</span></li>`).join('');
- for(const b of pick.children)b.setAttribute('aria-pressed',b.textContent===n);
-};
-pick.innerHTML=Object.keys(data).map(n=>`<button type="button">${n}</button>`).join('');
-pick.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.textContent)});
-show('Training');
+const flow=[
+ ['form','Website form','A customer sends an enquiry, day or night.'],
+ ['call','AI voice agent','Calls back, answers questions and checks fit.'],
+ ['crm','Zoho CRM','Creates the lead with the call summary attached.'],
+ ['bill','Zoho Books','Issues the invoice with a payment link.'],
+ ['chat','WhatsApp','Sends the confirmation and a reminder.']
+];
+document.getElementById('steps').innerHTML=flow.map(([p,t,d])=>`<li>${art(pics[p])}<b>${t}</b><span>${d}</span></li>`).join('');
 const t=new Date(),m=(t.getFullYear()-2025)*12+t.getMonth()-4+1,y=Math.floor(m/12),r=m%12;
 document.getElementById('now').textContent=[y&&y+(y>1?' yrs':' yr'),r&&r+(r>1?' mos':' mo')].filter(Boolean).join(' ');
 }
